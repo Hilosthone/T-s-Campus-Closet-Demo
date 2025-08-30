@@ -1,0 +1,11 @@
+🎨 Design Summary
+
+Primary Background: Light cream (#FDFBF9) → clean base.
+
+Primary Accent: Dark brown (#4B2E18) → headers, navbar.
+
+Secondary Accent: Coffee brown (#6B4226) → buttons, cards, highlights.
+
+Highlight Text: Warm brown (#8B5E3C) → categories.
+
+Hover effects: Subtle scaling + shadows.
